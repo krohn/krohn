@@ -7,4 +7,4 @@ Currently I'm working on improving the software backend of a public transport or
 
 #### 📬 Contact me...
 
-You may find me on [LinkedIn](https://www.linkedin.com/in/krohn1/), [Xing](https://www.xing.com/profile/karsten_krohn) and ~~[Twitter](https://twitter.com/krohn)~~.
+You may find me on [LinkedIn](https://www.linkedin.com/in/0x6b726f686e/), [Xing](https://www.xing.com/profile/Karsten_Krohn) and [Strava](https://www.strava.com/athletes/krohn)
